@@ -1,0 +1,16 @@
+Satoshi is a free, closed source font made available at Fontshare.com at the following url as of January 32, 2026:
+https://www.fontshare.com/fonts/satoshi
+
+From Fontshare's website on usage:
+
+All Fontshare fonts are 100% free for personal and commercial use.
+
+Currently there are two types of free fonts offered on Fontshare: “Closed Source” and “Open Source”. Closed Source fonts are proprietary freeware designed, produced and owned by the parent company of Fontshare, the Indian Type Foundry (ITF) and are governed by ITF’s Free Font License (FFL).
+
+Closed Source fonts are exclusive to Fontshare, meaning you will not find them anywhere else online.
+
+Open Source fonts, on the other hand, are the property of their respective designers and publishers, and are governed by SIL Open Font License (OFL). We identify top-notch open source fonts, review their quality, fix any design or technical bugs, and host their latest files on Fontshare, so you don’t have to go anywhere else. All Fontshare fonts, whether they are Closed or Open Source, are free fonts of the highest standard. Although Fontshare fonts are 100% free and can be used in any media, at any scale, at any location worldwide, we’d still recommend you to go through their licenses carefully.
+
+Please keep in mind that a font being free doesn't automatically mean that usage is not bounded by a license or that anyone can do anything with it. Especially if you have never read license terms for a font before,  More information about permitted usage of the Satoshi font and other Fontshare fonts can be found at the following page:
+
+https://www.fontshare.com/licenses/itf-ffl
