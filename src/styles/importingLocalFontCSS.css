@@ -1,11 +1,6 @@
+/* This code is an example of how to import a local font explicitly using CSS. For NextJS projects, it is NOT recommended to use this method but rather to import fonts using the built in NextJS font tools which are optimized for NextJS projects.  */
+
 /**
-*
-* This information is focused on how to import local fonts explicitly using CSS. For NextJS projects, it is recommended to NOT use this method but to import fonts using built in NextJS font tools which are more optimized for NextJS. Down below, there are three formats of the same font being imported into the web page. Each one has specific reasons for usage:
-*
-* - WOFF2 - the primary standard for websites, supported by roughly 98% of web browsers. Any modern browser fully supports WOFF2
-* - WOFF - an older version of WOFF2 only necessary to support some older browsers such as Internet Explorer versions 9-11 or older versions of Safari or Firefox.
-* - TTF - recommended for desktop use or for some design tools but is much larger than WOFF2 or WOFF and is thus highly discouraged for web use.
-* - EOT - a much older proprietary Microsoft font format required for compatibility Internet Explorer 8 and earlier. These are rarely used nowadays and isn't something most anyone would need to worry about.
 *
 * @license
 *
