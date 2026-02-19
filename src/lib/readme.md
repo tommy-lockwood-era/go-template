@@ -1,0 +1,10 @@
+The lib folder (short for library) in web applications is used to store well-structured, reusable code that provides supporting functionality for the core application. This code typically consists of self-contained modules that are decoupled from the main application's specific business logic and could theoretically be reused in other projects.
+
+lib is short for library which is often used for common files, utility classes, imported dependencies, or 'back in the days' also for dlls for (desktop) applications. It's in general a 'library' of supporting code for the core application. But there is no rule (not that I know of, at least) that says you should have a lib, or that its name is 'lib', or what to put in it.
+https://stackoverflow.com/questions/37220129/meaning-of-lib-directory-in-github-repositories#:~:text=lib%20is%20short%20for%20library,what%20to%20put%20in%20it.
+
+The lib directory, for most of my projects, is where I place shared components that might be used in multiple facets of my application. Things in this folder should not be tightly coupled to your application, and should theoretically be able to be plucked from one project to another, and work as expected (assuming all dependencies are available). Some examples of things I put in my lib folders:
+
+If I'm defining a policy/process for loading bootstrapped data off the page into my frontend code, I would define the class/method in a file in the lib folder. It is just functional, and not bound to any of my application code or DOM structure.
+If I need to build my own UI components (let's say I need to merge some Tagging functionality into a text area, and am unhappy with existing OSS alternatives), I would do it here. The code in lib just outlines how my component works, but doesn't implement any application-specific functionality. I can then include this in my core application and use it as if it were a third party library.
+Essentially, anything that could be a third party dependency that you don't want to place in it's own repository and set up management for, you can use lib and have that functionality cleanly decoupled within your primary app.
